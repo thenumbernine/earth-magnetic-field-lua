@@ -2,6 +2,8 @@
 
 ## Visualization of the WMM 2025 data.
 
+# [Try in Browser](https://thenumbernine.github.io/glapp/?file=run.lua&dir=%2Fearth-magnetic-field#)
+
 ![alt text](pics/pic4.png)
 
 ![alt text](pics/pic3.png)
