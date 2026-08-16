@@ -1496,7 +1496,7 @@ function App:updateGUI()
 	ig.igSetNextWindowBgAlpha(.3)
 	ig.igPushStyleColor_U32(ig.ImGuiCol_MenuBarBg, 0)
 	if ig.igBeginMainMenuBar() then
-		if ig.igBeginMenu'quakes:' then
+		if ig.igBeginMenu'settings:' then
 			ig.igText('fps: '..tostring(self.fps))
 
 			ig.luatableCheckbox('ortho', self.view, 'ortho')
