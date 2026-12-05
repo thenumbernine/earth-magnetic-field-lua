@@ -164,7 +164,7 @@ local gradients = {
 				n, 1, 4, 'unsigned char', function(u)
 					local s = (u+.5)/n
 					-- TODO this but in shader so we can dynamically change it
-					local alpha = bit.band(u, 15) == 0 and 255 or 0
+					local alpha = u & 15 == 0 and 255 or 0
 					return 255*s,255*s,255*s,alpha
 				end
 			)
@@ -1414,7 +1414,7 @@ end
 --]=]
 
 function App:update(...)
-	gl.glClear(bit.bor(gl.GL_COLOR_BUFFER_BIT, gl.GL_DEPTH_BUFFER_BIT))
+	gl.glClear(gl.GL_COLOR_BUFFER_BIT | gl.GL_DEPTH_BUFFER_BIT)
 
 	gl.glEnable(gl.GL_DEPTH_TEST)
 
